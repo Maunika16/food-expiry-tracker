@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food Expiry Fridge Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+ <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🧊</text></svg>" />
+</head>
+
+<body>
+
+<div class="fridge">
+
+<h1>🧊 Food Expiry Fridge Tracker</h1>
+
+<form id="foodForm">
+
+<input type="text" id="foodName" placeholder="Food Name" required>
+
+<input type="date" id="expiryDate" required>
+
+<select id="category">
+<option>Dairy</option>
+<option>Vegetable</option>
+<option>Packed Food</option>
+</select>
+
+<select id="shelf">
+<option value="0">Top Shelf</option>
+<option value="1">Middle Shelf</option>
+<option value="2">Bottom Shelf</option>
+</select>
+
+<button type="submit">Add Food</button>
+
+</form>
+
+<div id="shelveContainer"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
