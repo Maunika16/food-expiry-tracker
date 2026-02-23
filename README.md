@@ -13,4 +13,4 @@ A simple web app to track food items and their expiry dates.
 - Expiry alerts (UI level)
 
 ## Author
-Mauni
+Maunika
