@@ -50,7 +50,7 @@ function renderFoods(){
 
   container.innerHTML="";
 
-  const shelfNames = ["Top Shelf","Middle Shelf","Bottom Shelf"];
+  const shelfNames = ["Freezer","Middle Shelf","Bottom Shelf"];
 
   for(let i=0;i<3;i++){
 
